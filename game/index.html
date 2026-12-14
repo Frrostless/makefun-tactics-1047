@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>HIGHFALL — height is damage, height is time</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="topbar">
+  <div id="brand">▲ HIGHFALL <span>height is damage · height is time</span></div>
+  <div class="gauge" id="tempo-gauge"></div>
+  <div class="gauge" id="clock-gauge"></div>
+  <div id="counts"></div>
+</header>
+<main>
+  <aside id="left">
+    <section id="campaign-panel"></section>
+    <section id="roster-panel"></section>
+  </aside>
+  <section id="center">
+    <div id="turn-order"></div>
+    <canvas id="board" width="640" height="512"></canvas>
+    <div id="forecast"></div>
+    <div id="actions"></div>
+  </section>
+  <aside id="right">
+    <section id="skill-panel"></section>
+    <section id="relic-panel"></section>
+    <section id="log-panel"></section>
+  </aside>
+</main>
+<footer>Click a unit → blue tiles move (climbing costs +1/step, descending free) · red ring = attack range ·
+downhill +2 dmg &amp; +8% crit per step and banks tempo · 30 tempo = extra action · bank 100 = victory clock wins ·
+hold height 3–4 to bank tempo each round · keys: E end turn, X extra action, S skill, N next unit</footer>
+<script type="module" src="src/main.js"></script>
+</body></html>
